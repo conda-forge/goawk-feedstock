@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.32.0"
+  version: "1.33.0"
 
 package:
   name: goawk
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/benhoyt/goawk/archive/v${{ version }}.tar.gz
-  sha256: 5425248c199bf506987af0deff9109bbdeecfb723f11b30c712c54a10b78f1a9
+  sha256: 94238a0fe644904c986657dc4710ecbdc7ea22339361dede2477c95d45ec211a
 
 build:
   number: 0
